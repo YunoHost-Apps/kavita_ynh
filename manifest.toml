@@ -7,7 +7,7 @@ name = "Kavita"
 description.en = "Media server for your comics, manga and books"
 description.fr = "Serveur multimédia pour vos bandes dessinées, mangas et livres"
 
-version = "0.9.1.4~ynh1"
+version = "0.9.2~ynh1"
 
 maintainers = [ ]
 
@@ -49,12 +49,12 @@ ram.runtime = "50M"
 
     [resources.sources.main]
     in_subdir = true
-    amd64.url = "https://github.com/Kareadita/Kavita/releases/download/v0.9.1.4/kavita-linux-x64.tar.gz"
-    amd64.sha256 = "609805b394132d5c1ad8ecef312654fd93b6b06af59b4b1d909e75b81a91860b"
-    arm64.url = "https://github.com/Kareadita/Kavita/releases/download/v0.9.1.4/kavita-linux-arm64.tar.gz"
-    arm64.sha256 = "1384aa60c32d4ec35c4d2085cb9ade9d97b3564f3491211c7d35bf4d8b60c740"
-    armhf.url = "https://github.com/Kareadita/Kavita/releases/download/v0.9.1.4/kavita-linux-arm.tar.gz"
-    armhf.sha256 = "4e1854a18bea8832f5d9500d3e77162caed8d1615a613ea40abcb5110af5e9e5"
+    amd64.url = "https://github.com/Kareadita/Kavita/releases/download/v0.9.2/kavita-linux-x64.tar.gz"
+    amd64.sha256 = "34a6274cdd38b618bfd0c2581c00bdde8bfb938b15b86bbb3b4df6df59f22432"
+    arm64.url = "https://github.com/Kareadita/Kavita/releases/download/v0.9.2/kavita-linux-arm64.tar.gz"
+    arm64.sha256 = "4b5f4f8b385865f9655e5be07e3765807f2e5745930ef179257b160d9415040b"
+    armhf.url = "https://github.com/Kareadita/Kavita/releases/download/v0.9.2/kavita-linux-arm.tar.gz"
+    armhf.sha256 = "f2b13b3a49eee36c77a9649084a1ea17c81a2ecd3d43e94fd0a10a1be30cd35b"
 
     # https://yunohost.org/fr/packaging_apps_resources#regarding-autoupdate
     autoupdate.strategy = "latest_github_release"
